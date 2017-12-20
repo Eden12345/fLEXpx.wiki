@@ -1,9 +1,9 @@
-Post Pictures
-Follows
-Home Feed
-Profile Page
+* Post Pictures
+* Follows
+* Home Feed
+* Profile Page
 
 3 required:
-User Auth
-Production README
-Post to Heroku
+* User Auth
+* Production README
+* Post to Heroku
