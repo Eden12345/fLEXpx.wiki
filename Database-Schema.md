@@ -19,6 +19,7 @@ id | integer | not null, primary key
 title | string | not null, unique
 image_url | string | not null
 uploader_id | integer | not null, indexed, foreign key
+preferred_order | integer | default: null
 created_at | datetime | not null
 updated_at | datetime | not null
 
