@@ -4,7 +4,7 @@
     * Home Feed Link
     * Search Bar
     * Sign Up/Log In (when logged out)
-    * Drop Down Menu (when logged in) - Profile Page Link, Liked Photos Link, Log Out Link
+    * Drop Down Menu (when logged in) - Profile Page Link, Liked Photos Link (maybe), Log Out Link
     * Upload Photo (when logged in)
   * MainPage
   * Footer
@@ -12,21 +12,25 @@
 # Home Feed
 Note: The Home Feed looks different depending on whether or not you are logged in (see wireframes).
 * Landing Page Header with Sign Up Link (when not signed in)
-* Popular Photos Index Container (different design if signed in)
-  * Popular Photos Index
-    * Photo Show Page
+* Photos Index Container (popular) (different design and includes followed users' uploaded photos if signed in)
+  * Photos Index (popular)
+    * Photo Page
 
 # Log In/Sign Up
 * Session Form Container
   * Session Form
 
 # Profile Page
-Question: Should this use the same component as the Popular Photos Index, but with different design and a different header?
+Note: This use the same component as the Popular Photos Index, but with different design and a different header( right Oscar?). It would essentially only be different in that it would display a different set of photos.
 * Profile Page Header Container
-* Uploaded Photos Index Container
-  * Uploaded Photos Index
-    * Uploaded Photo Page
+* Photos Index Container (uploads)
+  * Photos Index (uploads)
+    * Photo Page
 
-Upload Photo
+# Upload Photo
 * Upload Photo Container
   * Upload Photo
+
+# Other Potential Features
+* Can change order that photos appear in on your profile page (hence "fLEXpx")
+* Implement a Discover Page if you have unexpected extra time
