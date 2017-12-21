@@ -16,7 +16,8 @@ Note: The Home Feed looks different depending on whether or not you are logged i
   * Photos Index (popular)
     * Photo Page
 
-
+[[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
+[[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_2.png]]
 
 # Log In/Sign Up
 * Session Form Container
@@ -31,9 +32,13 @@ Note: This could use the same component as the Popular Photos Index, but with di
   * Photos Index (uploads)
     * Photo Page
 
+[[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/profile_page_wireframe.png]]
+
 # Upload Photo
 * Upload Photo Container
   * Upload Photo
+
+[[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/upload_photo_wireframe.png]]
 
 # Other Potential Features
 * Can change order that photos appear in on your profile page (hence "fLEXpx")
