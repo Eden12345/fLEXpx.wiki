@@ -6,7 +6,7 @@
     * Sign Up/Log In (when logged out)
     * Drop Down Menu (when logged in) - Profile Page Link, Liked Photos Link (maybe), Log Out Link
     * Upload Photo (when logged in)
-  * MainPage
+  * MainPage (all other components rendered here)
   * Footer
 
 # Home Feed
@@ -16,12 +16,16 @@ Note: The Home Feed looks different depending on whether or not you are logged i
   * Photos Index (popular)
     * Photo Page
 
+
+
 # Log In/Sign Up
 * Session Form Container
   * Session Form
 
+![](https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/sign_in_wireframe.pdf)
+
 # Profile Page
-Note: This use the same component as the Popular Photos Index, but with different design and a different header (right Oscar?). It would essentially only be different in that it would display a different set of photos.
+Note: This could use the same component as the Popular Photos Index, but with different design and a different header, right Oscar? It would essentially only be different in that it would display a different set of photos.
 * Profile Page Header Container
 * Photos Index Container (uploads)
   * Photos Index (uploads)
