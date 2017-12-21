@@ -16,9 +16,9 @@ Note: The Home Feed looks different depending on whether or not you are logged i
   * Photos Index (popular)
     * Photo Page
 
-Not signed in:
+## Not signed in:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
-Signed in:
+## Signed in:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_2.png]]
 
 # Log In/Sign Up
