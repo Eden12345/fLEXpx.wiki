@@ -1,3 +1,5 @@
+Note: Does signedIn not need to be nested under "entities" even though it hits the database?
+
 ```js
 {
   entities: {
@@ -46,8 +48,10 @@
   },
   signedIn: {
     loading: false
-    id: nil,
-    username: ""
+    id: null,
+    username: null,
+    profileImage: null,
+    bannerImage: null
   },
   errors: {
     login: ["Incorrect username/password combination"],
