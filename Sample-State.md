@@ -51,7 +51,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    upload_image: ["There was an error uploading your image"]
+    uploadImage: ["There was an error uploading your image"]
   }
 }
 ```
