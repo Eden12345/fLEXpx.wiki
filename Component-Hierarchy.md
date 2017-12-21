@@ -8,6 +8,7 @@
     * Upload Photo (when logged in)
   * MainPage (all other components rendered here)
   * Footer
+``
 
 # Home Feed
 Note: The Home Feed looks different depending on whether or not you are logged in (see wireframes).
