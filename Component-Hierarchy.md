@@ -16,15 +16,16 @@ Note: The Home Feed looks different depending on whether or not you are logged i
   * Photos Index (popular)
     * Photo Page
 
-## Not signed in:
+### Home Page Wireframe 1 (not signed in):
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
-## Signed in:
+### Home Page Wireframe 2 (signed in):
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_2.png]]
 
 # Log In/Sign Up
 * Session Form Container
   * Session Form
 
+### Log In/Sign Up Wireframe:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/sign_in_wireframe.png]]
 
 # Profile Page
@@ -34,12 +35,14 @@ Note: This could use the same component as the Popular Photos Index, but with di
   * Photos Index (uploads)
     * Photo Page
 
+### Profile Page Wireframe:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/profile_page_wireframe.png]]
 
 # Upload Photo
 * Upload Photo Container
   * Upload Photo
 
+### Upload Photo Wireframe:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/upload_photo_wireframe.png]]
 
 # Other Potential Features
