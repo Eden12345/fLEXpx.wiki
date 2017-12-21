@@ -22,7 +22,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
 * Session Form Container
   * Session Form
 
-![](https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/sign_in_wireframe.pdf)
+[[(https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/sign_in_wireframe.pdf)]]
 
 # Profile Page
 Note: This could use the same component as the Popular Photos Index, but with different design and a different header, right Oscar? It would essentially only be different in that it would display a different set of photos.
