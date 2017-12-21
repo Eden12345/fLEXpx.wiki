@@ -5,23 +5,28 @@
     * Search Bar
     * Sign Up/Log In (when logged out)
     * Drop Down Menu (when logged in) - Profile Page Link, Liked Photos Link, Log Out Link
+    * Upload Photo (when logged in)
   * MainPage
   * Footer
 
 # Home Feed
-Note: The home page looks different depending on whether or not you are logged in (see wireframes).
+Note: The Home Feed looks different depending on whether or not you are logged in (see wireframes).
 * Landing Page Header with Sign Up Link (when not signed in)
 * Popular Photos Index Container (different design if signed in)
   * Popular Photos Index
-    * Photos Show Page
+    * Photo Show Page
 
 # Log In/Sign Up
 * Session Form Container
   * Session Form
 
-* Recommended Albums Index Container
-  * Recommended Albums Index
-    * Album Show Page
-* Follows Index Container
-  * Follows Index
-    * User Show Page
+# Profile Page
+Question: Should this use the same component as the Popular Photos Index, but with different design and a different header?
+* Profile Page Header Container
+* Uploaded Photos Index Container
+  * Uploaded Photos Index
+    * Uploaded Photo Page
+
+Upload Photo
+* Upload Photo Container
+  * Upload Photo
