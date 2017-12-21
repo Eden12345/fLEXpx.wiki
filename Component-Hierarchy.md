@@ -12,8 +12,8 @@
 # Home Feed
 Note: The Home Feed looks different depending on whether or not you are logged in (see wireframes).
 * Landing Page Header with Sign Up Link (when not signed in)
-* Photos Index Container (popular) (different design and includes followed users' uploaded photos if signed in)
-  * Photos Index (popular)
+* Photos Index Container (popular) (has different design and also includes followed users' uploads if signed in)
+  * Photos Index
     * Photo Page
 
 ### Home Feed Wireframe 1 (not signed in):
@@ -32,7 +32,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
 Note: This could use the same component as the Popular Photos Index, but with different design and a different header, right Oscar? It would essentially only be different in that it would display a different set of photos.
 * Profile Page Header Container
 * Photos Index Container (uploads)
-  * Photos Index (uploads)
+  * Photos Index
     * Photo Page
 
 ### Profile Page Wireframe:
