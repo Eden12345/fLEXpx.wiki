@@ -46,5 +46,5 @@ Note: This could use the same component as the Popular Photos Index, but with di
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/upload_photo_wireframe.png]]
 
 # Other Potential Features
-* Can change order that photos appear in on your profile page (hence "fLEXpx")
-* Implement a Discover Page if you have unexpected extra time
+* Allow users to change the order that their photos appear in on their profile pages (hence "fLEXpx")
+* Implement a Discover Page if there time to do so
