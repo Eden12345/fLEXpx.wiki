@@ -21,7 +21,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
   * Session Form
 
 # Profile Page
-Note: This use the same component as the Popular Photos Index, but with different design and a different header( right Oscar?). It would essentially only be different in that it would display a different set of photos.
+Note: This use the same component as the Popular Photos Index, but with different design and a different header (right Oscar?). It would essentially only be different in that it would display a different set of photos.
 * Profile Page Header Container
 * Photos Index Container (uploads)
   * Photos Index (uploads)
