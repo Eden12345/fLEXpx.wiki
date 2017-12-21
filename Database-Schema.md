@@ -1,9 +1,4 @@
-| username   | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
-##Users
+## Users
 
 column name | data type | details
 ------------------- | ------------- | --------------------------
@@ -16,7 +11,7 @@ session_token | string | not null, indexed
 created_at | datetime | not null
 updated_at | datetime | not null
 
-##Photos
+## Photos
 
 column name | data type | details
 ------------------- | ------------- | --------------------------
@@ -29,7 +24,7 @@ updated_at | datetime | not null
 
 
 
-##Likes
+## Likes
 
 column name | data type | details
 ------------------- | ------------- | --------------------------
@@ -40,7 +35,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 
-##Follows
+## Follows
 
 column name | data type | details
 ------------------- | ------------- | --------------------------
