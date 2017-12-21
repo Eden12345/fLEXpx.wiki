@@ -4,17 +4,12 @@
     * Home Feed Link
     * Search Bar
     * Sign Up/Log In (when logged out)
-    * Drop Down Menu (when logged in)
-      * Profile Page Link
-      * Liked Photos Link
-      
-      * Log Out
+    * Drop Down Menu (when logged in) - Profile Page Link, Liked Photos Link, Log Out Link
   * MainPage
   * Footer
 
-Note: The home page looks different depending on whether or not you are logged in (see wireframes).
-
 # Home Feed
+Note: The home page looks different depending on whether or not you are logged in (see wireframes).
 * Landing Page Header with Sign Up Link (when not signed in)
 * Popular Photos Index Container (different design if signed in)
   * Popular Photos Index
