@@ -1,7 +1,6 @@
 ## Frontend
 * /
 * /users/show
-* /photos
 * /login
 * /upload
 
