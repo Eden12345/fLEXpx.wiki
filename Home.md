@@ -1,4 +1,4 @@
-Welcome to the fLEXpx wiki!
+Project outline:
 
 + [MVP List](MVP-List)
 + [Schema](Database-Schema)
