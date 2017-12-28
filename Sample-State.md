@@ -47,7 +47,6 @@ Note: Does signedIn not need to be nested under "entities" even though it hits t
     }
   },
   session: {
-    loggedIn: true,
     currentUser: {
       id: 1,
       username: "eden"
