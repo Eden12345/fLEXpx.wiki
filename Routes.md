@@ -1,6 +1,6 @@
 ## Frontend
 * /
-* /users/show
+* /:user_id/show
 * /login
 * /upload
 
