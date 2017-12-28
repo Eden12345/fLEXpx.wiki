@@ -8,10 +8,12 @@
   * Banner Image/Profile Image
   * Uploaded Photos
 5. Post Photos
-  * Upload Photo Page
-  * Adds Photo to Profile Page
+    * Upload Photo Page
+    * Paperclip integration
+    * Adds Photo to Profile Page
 6. Follows
-  * Join Table for User/Follows/Photo
+  * Join Table for Users/Follows/Photos
+  * 
 7. Home Feed
 8. User/Photo Search
 9. fLEX Ordering
