@@ -4,14 +4,13 @@
     * Sign Up/Log In Page
     * Responsive Nav Bar
     * Demo User
+5. Post Photos
+    * Upload Photo Page
+    * Paperclip integration
 4. Profile Page
     * Banner Image/Profile Image
     * Displays User's Uploaded Photos in Dynamic View
     * Photos Can Be Enlarged to Fit Window
-5. Post Photos
-    * Upload Photo Page
-    * Paperclip integration
-    * Adds Photo to Profile Page
 6. User/Photo Search
     * Search Field in Nav Bar
     * Drop Down List for Profiles Matching Search
