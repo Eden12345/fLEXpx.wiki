@@ -13,7 +13,7 @@
 # Home Feed
 Note: The Home Feed looks different depending on whether or not you are logged in (see wireframes).
 * Landing Page Header with Sign Up Link (when not signed in)
-* Photos Index Container (popular) (has different design and also includes followed users' uploads if signed in)
+* Photos Index Container (when signed in)
   * Photos Index
     * Enlarge Photo
 
