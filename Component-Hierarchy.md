@@ -17,6 +17,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
     * Enlarge Photo
 
 ### Home Feed Wireframe 1 (not signed in):
+(maybe we should remove the popular photos section here and just have a background image?)
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
 ### Home Feed Wireframe 2 (signed in):
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_2.png]]
@@ -29,11 +30,10 @@ Note: The Home Feed looks different depending on whether or not you are logged i
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/sign_in_wireframe.png]]
 
 # Profile Page
-Note: This could use the same component as the Popular Photos Index, but with different design and a different header, right Oscar? It would essentially only be different in that it would display a different set of photos.
 * Profile Page Header Container
 * Photos Index Container (uploads)
   * Photos Index
-    * Photo Page
+    * Enlarge Photo
 
 ### Profile Page Wireframe:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/profile_page_wireframe.png]]
@@ -44,7 +44,3 @@ Note: This could use the same component as the Popular Photos Index, but with di
 
 ### Upload Photo Wireframe:
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/upload_photo_wireframe.png]]
-
-# Other Potential Features
-* Allow users to change the order that their photos appear in on their profile pages (hence "fLEXpx")
-* Implement a Discover Page if there time to do so
