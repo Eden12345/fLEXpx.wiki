@@ -3,9 +3,10 @@
   * Navbar
     * Home Feed Link
     * Search Bar
-    * Sign Up/Log In (when logged out)
     * Drop Down Menu (when logged in) - Profile Page Link, Log Out Link
     * Upload Photo (when logged in)
+    * Log In Link - where Drop Down Menu would be (when logged out)
+    * Sign Up Link - where Upload Photo would be (when logged out)
   * MainPage (all other components rendered here)
   * Footer
 
