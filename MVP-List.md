@@ -15,9 +15,9 @@
       * A Small Message Will Declare Which Kind of Match
 6. Follows
     * Join Table for Users/Follows/Photos
-    * Follows for CurrentUser in Session State
+    * Follows for the Current User in Session State
 7. Home Feed
-    * Displays Photos Uploaded by Users that CurrentUser is Following
+    * Displays Photos Uploaded by Users that the Current User is Following
 8. Post Photos
     * Upload Photo Page
     * Paperclip integration
