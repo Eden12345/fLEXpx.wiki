@@ -1,8 +1,8 @@
 1. Production README
 2. Post to Heroku
 3. User Authentication
-    * Sign Up Flow
-    * Log In/Log Out in Nav Bar
+    * Sign Up/Log In Page
+    * Responsive Nav Bar
     * Demo User
 4. Profile Page
     * Banner Image/Profile Image
