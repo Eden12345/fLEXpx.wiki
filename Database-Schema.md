@@ -51,9 +51,9 @@ updated_at | datetime | not null
 
 The database will reset to these seeds every 24 hours
 
-* Nature (lake, river, forest, night sky, mountains)
-* Animals (dogs, cats, horses, birds, fish)
-* Cities (bridge, skyscraper, road, urban buildings/architecture)
-* People (love, family, sports, music)
-* Food (coffee, kitchen, restaurant)
-* DemoUser (random photos)
+* Nature Boy (lake, river, forest, night sky, mountains)
+* City Girl (bridge, skyscraper, road, urban buildings/architecture)
+* Animal Lover (dogs, cats, horses, birds, fish)
+* People Person (love, family, sports, music)
+* Food Obsessed (coffee, kitchen, restaurant, bar)
+* Demo User (random photos)
