@@ -4,7 +4,7 @@
     * Home Feed Link
     * Search Bar
     * Sign Up/Log In (when logged out)
-    * Drop Down Menu (when logged in) - Profile Page Link, Liked Photos Link (maybe), Log Out Link
+    * Drop Down Menu (when logged in) - Profile Page Link, Log Out Link
     * Upload Photo (when logged in)
   * MainPage (all other components rendered here)
   * Footer
