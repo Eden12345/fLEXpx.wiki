@@ -46,3 +46,14 @@ user_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
+
+## Seed Ideas
+
+The database will reset to these seeds every 24 hours
+
+* Nature (lake, river, forest, night sky, mountains)
+* Animals (dogs, cats, horses, birds, fish)
+* Cities (bridge, skyscraper, road, urban buildings/architecture)
+* People (love, family, sports, music)
+* Food (coffee, kitchen, restaurant)
+* DemoUser (random photos)
