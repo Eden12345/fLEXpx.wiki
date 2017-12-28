@@ -14,7 +14,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
 * Landing Page Header with Sign Up Link (when not signed in)
 * Photos Index Container (popular) (has different design and also includes followed users' uploads if signed in)
   * Photos Index
-    * Photo Page
+    * Enlarge Photo
 
 ### Home Feed Wireframe 1 (not signed in):
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
