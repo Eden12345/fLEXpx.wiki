@@ -20,6 +20,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
 (maybe we should remove the popular photos section here?)
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
 ### Home Feed Wireframe 2 (signed in):
+(maybe have a message here telling new users to follow some accounts if they haven't yet?)
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_2.png]]
 
 # Log In/Sign Up
