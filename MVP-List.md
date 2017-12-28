@@ -1,7 +1,9 @@
+* Profile Page
 * Post Pictures
 * Follows
 * Home Feed
-* Profile Page
+* User/Picture Search (give seeds obvious names)
+* fLEX Ordering (later implement drag and drop if possible?)
 
 3 required:
 * User Auth
