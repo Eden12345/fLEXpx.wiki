@@ -34,7 +34,7 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 ## Likes
-This table may not be necessary
+(This table may not be necessary)
 
 column name | data type | details
 ------------------- | ------------- | --------------------------
