@@ -17,10 +17,7 @@ Note: The Home Feed looks different depending on whether or not you are logged i
     * Enlarge Photo
 
 ### Home Feed Wireframe 1 (not signed in):
-(maybe we should remove the popular photos section here and just have a background image?)
-
-
-
+(maybe we should remove the popular photos section here?)
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_1.png]]
 ### Home Feed Wireframe 2 (signed in):
 [[https://github.com/Eden12345/fLEXpx/blob/master/assets/wireframes/home_feed_wireframe_2.png]]
