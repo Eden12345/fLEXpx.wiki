@@ -1,5 +1,3 @@
-Note: Does signedIn not need to be nested under "entities" even though it hits the database?
-
 ```js
 {
   entities: {
