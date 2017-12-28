@@ -4,8 +4,8 @@ column name | data type | details
 ------------------- | ------------- | --------------------------
 id | integer | not null, primary key
 username | string | not null, unique
-profile_image | string |
-banner_image | string |
+profile_image_url | string |
+banner_image_url | string |
 password_digest | string | not null
 session_token | string | not null, indexed
 created_at | datetime | not null
@@ -23,19 +23,6 @@ preferred_order | integer | default: null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-
-
-## Likes
-
-column name | data type | details
-------------------- | ------------- | --------------------------
-id | integer | not null, primary key
-liker_id | integer | not null, indexed, foreign key
-photo_id | integer | not null, indexed, foreign key
-created_at | datetime | not null
-updated_at | datetime | not null
-
-
 ## Follows
 
 column name | data type | details
@@ -46,10 +33,20 @@ user_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
+## Likes
+This table may not be necessary
 
-## Seed Ideas
+column name | data type | details
+------------------- | ------------- | --------------------------
+id | integer | not null, primary key
+liker_id | integer | not null, indexed, foreign key
+photo_id | integer | not null, indexed, foreign key
+created_at | datetime | not null
+updated_at | datetime | not null
 
-The database will reset to these seeds every 24 hours
+## Seeded Profiles
+
+Grab seeds from Pexels. The database will reset to these seeds every 24 hours.
 
 * Nature Boy (lake, river, forest, night sky, mountains)
 * City Girl (bridge, skyscraper, road, urban buildings/architecture)
