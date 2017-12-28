@@ -19,7 +19,9 @@
     * Displays Photos Uploaded by Users that CurrentUser is Following
 8. User/Photo Search (potential feature)
     * Search Field in Nav Bar
-    * Drop Down List for Profiles Matching Search or Profiles with Uploads Matching Search
+    * Drop Down List for Profiles Matching Search
+      * Profiles Listed are Matches or Have Matching Uploads
+      * A Small Message Will Declare Which Kind of Match
 9. fLEX Ordering (potential feature)
     * Allows User to Order Uploads on Their Profile Page
     * Polish With Drag & Drop Functionality
