@@ -1,19 +1,25 @@
 1. Production README
 2. Post to Heroku
 3. User Authentication
-  * Sign Up Flow
-  * Log In/Log Out
-  * Demo User
+    * Sign Up Flow
+    * Log In/Log Out in Nav Bar
+    * Demo User
 4. Profile Page
-  * Banner Image/Profile Image
-  * Uploaded Photos
+    * Banner Image/Profile Image
+    * Displays User's Uploaded Photos in Dynamic View
+    * Photos Can Be Enlarged to Fit Window
 5. Post Photos
-   * Upload Photo Page
-   * Paperclip integration
-   * Adds Photo to Profile Page
+    * Upload Photo Page
+    * Paperclip integration
+    * Adds Photo to Profile Page
 6. Follows
-  * Join Table for Users/Follows/Photos
-  * 
+    * Join Table for Users/Follows/Photos
+    * Follows for CurrentUser in Session State
 7. Home Feed
-8. User/Photo Search
-9. fLEX Ordering
+    * Displays Photos Uploaded by Users that CurrentUser is Following
+8. User/Photo Search (potential feature)
+    * Search Field in Nav Bar
+    * Drop Down List for Results
+9. fLEX Ordering (potential feature)
+    * Allows User to Order Uploads on Their Profile Page
+    * Polish With Drag & Drop Functionality
