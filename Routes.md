@@ -7,6 +7,7 @@
 
 ## Backend
 * /api/users
+* /api/users/:user_id
 * /api/session
 * /api/photos
 * /api/follows
