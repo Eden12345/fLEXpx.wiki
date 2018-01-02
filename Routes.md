@@ -2,6 +2,7 @@
 * /
 * /:user_id/show
 * /login
+* /signup
 * /upload
 
 
