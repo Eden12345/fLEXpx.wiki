@@ -28,7 +28,7 @@ updated_at | datetime | not null
 column name | data type | details
 ------------------- | ------------- | --------------------------
 id | integer | not null, primary key
-liker_id | integer | not null, indexed, foreign key
+follower_id | integer | not null, indexed, foreign key
 user_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
