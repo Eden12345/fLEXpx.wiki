@@ -29,7 +29,7 @@ column name | data type | details
 ------------------- | ------------- | --------------------------
 id | integer | not null, primary key
 follower_id | integer | not null, indexed, foreign key
-user_id | integer | not null, indexed, foreign key
+followee_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
@@ -40,7 +40,7 @@ column name | data type | details
 ------------------- | ------------- | --------------------------
 id | integer | not null, primary key
 liker_id | integer | not null, indexed, foreign key
-photo_id | integer | not null, indexed, foreign key
+liked_photo_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
