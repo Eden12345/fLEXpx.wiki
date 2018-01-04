@@ -4,8 +4,8 @@ column name | data type | details
 ------------------- | ------------- | --------------------------
 id | integer | not null, primary key
 username | string | not null, unique
-profile_image_id | string | indexed, foreign key
-banner_image_id | string | indexed, foreign key
+profile_photo_id | string | indexed, foreign key
+banner_photo_id | string | indexed, foreign key
 password_digest | string | not null
 session_token | string | not null, indexed
 created_at | datetime | not null
